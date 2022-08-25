@@ -1,0 +1,3 @@
+la libertad es un derecho que todo ser humano debe tener sin importar tu raza, genero, sexo, nacionalidad, cultura o pensamientos.
+la libertad se debe hablar y aprender de ello para poder educar a los mas niños y a los que no tienen conocimientos sobre aquellos momentos dificiles o 
+complicados en alguna etapa de su vida. esto se puede comunicar entre un grupo numeroso de personas para dialogar las consecuencias y beneficios que tiene la libertad en cualquier momento o lugar determinado.
