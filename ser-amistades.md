@@ -1,0 +1,1 @@
+para mi la infancia que tuve feliz y alegre, las personas que estuvieron siempre conmigo en mi infancia y en toda mi vida han sido mis padres, ya que me han apoyado desde el comienzo con mi estudio, mis emociones, mis pensamientos e ideas. han estado conmigo en todos los momentos malos y buenos sin importar las circunstancias.
